@@ -1,4 +1,4 @@
-Renders a video-player with duration, category and release-date attributes
+Renders a video-player with duration, category and release-date attributes. Video- and thumbnail-sources for this component should be stored on www.cloudinary.com
 
 ### Props
 ```videosrc``` ```thumbnail``` ```length``` ```date``` ```category```

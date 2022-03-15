@@ -1,4 +1,3 @@
-# VideoHeader.vue
 Renders a video-player with duration, category and release-date attributes
 
 ### Props

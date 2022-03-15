@@ -7,4 +7,4 @@ Renders a video-player with duration, category and release-date attributes
 ```<video-header :category="category" :videosrc="video" :date="date" :length="length" :thumbnail="thumbnail"></video-header>```
 
 ### Example-Image
-![Imgur](https://i.imgur.com/08nrZwr.png)
+![Imgur](https://i.imgur.com/JZEwrcF.png)

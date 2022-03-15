@@ -1,0 +1,1 @@
+Renders the same video header as [[VideoHeader]], just only for Youtube-links.

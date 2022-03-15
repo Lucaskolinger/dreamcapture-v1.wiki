@@ -6,6 +6,6 @@ The thumbnail will automatically be the YouTube-thumbnail.
 ```length``` ```date``` ```category``` ```link```
 
 ### Example
-<video-header-yt :category="category" :date="date" :length="length" :link="link"></video-header-yt>
+```<video-header-yt :category="category" :date="date" :length="length" :link="link"></video-header-yt>```
 
 ### Example-Image

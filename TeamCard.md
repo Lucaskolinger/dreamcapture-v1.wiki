@@ -4,3 +4,11 @@ Renders a single team-list element; Has to live inside a [[TeamSection]] and to 
 ```role``` ```name```
 
 ### Usage
+```
+<template>
+    <team-card role="Produktion" name="Finn-Oliver Walter (Schnitt | Ton-Mischung), Kilian Herde (Farben)"><team-card>
+</template>
+```
+
+### Example-Image
+![Imgur](https://i.imgur.com/9t17Qxn.png)

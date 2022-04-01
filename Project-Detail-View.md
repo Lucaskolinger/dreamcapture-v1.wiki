@@ -3,8 +3,12 @@ The detail-page for each project can be composed of the following components. Pl
 - [[VideoHeader]] ```<video-header></video-header>``` 
 - [[VideoHeaderYt]] ```<video-header-yt></video-header-yt>``` 
 - [[TextPosterSection]] ```<text-poster-section></text-poster-section>```
+
 - [[TeamSection]] ```<team-section></team-section>``` 
 - [[TeamCard]] ```<team-card></team-card>```
+
+- [[CastSection]] ```<cast-section></cast-section>```
+- [[CastCard]] ```<cast-section></cast-section>```
 
 ### Adding new projects
 - To create a new page, just add a new ```.md``` file inside ```/content/projects```. Add the project data as yaml-frontmatter.

@@ -1,3 +1,4 @@
-Welcome to the dreamcapture wiki!
+This Wiki can be used to get information about how to add new pages and how to use the the component library.
 
-How to add a new page: [[Project Detail View]]
+To get started, learn how to add new pages starting here:
+[[Project Detail View]]

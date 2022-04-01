@@ -1,7 +1,7 @@
 Hosts a collection of [[TeamCard]] components.
 
 ### Props
-The TeamSection itself has no props. I only surrounds the [[TeamCard]] elements, which intern have to be wrapped with ```<template></template>```
+The TeamSection itself has no props. It only surrounds the [[TeamCard]] elements, which intern have to be wrapped with ```<template></template>```
 
 ### Usage
 ```
